@@ -1,0 +1,130 @@
+:root {
+    --smooth: transform 0.2s ease, background-color 0.2s ease; 
+    --scale: scale(1.10);
+    --nav-font-size: 30px;
+}
+body {
+    margin: 5px;
+    background-image: url(img/409185bOqVEZlV.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+#container {
+    display: flex;
+    min-height: 20vh;
+    justify-content: center;
+}
+#dock {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 60px;
+    width: 580px;
+    border-radius: 15px;
+    background-color: rgba(40, 40, 40, 0.141);
+    gap: 40px;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+}
+.no-underline {
+    text-decoration: none;
+    color: black;
+}
+#aboutme-button {
+    font-size: var(--nav-font-size);
+    transition: var(--smooth)
+}
+#projects-button {
+    font-size: var(--nav-font-size);
+    transition: var(--smooth)
+}
+#content-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+#aboutme-button:hover{
+    transform: var(--scale);
+}
+#projects-button:hover{
+    transform: var(--scale);
+}
+#programing-dock{
+    display: flex;
+    width: 360px;
+    height: 70px;
+    background-color: rgba(16, 16, 16, 0.209);
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    backdrop-filter: blur(8px);
+}
+.box{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 50px;
+    height: 50px;
+    background-color: rgba(60, 59, 59, 0.178);
+}
+#python-icon {
+    height: 30px;
+    width: 30px;
+}
+#html-icon {
+    width: 45px;
+    height: 45px;
+}
+#css-icon {
+    height: 35px;
+    width: 35px;
+}
+#js-icon {
+    height: 37px;
+    width: 37px;
+}
+#aboutme-text {
+    background: rgba(0, 0, 0, 0.402);
+    padding: 16px;
+    border-radius: 10px;
+    color: #E8E6DC;
+}
+#linux-icon {
+    height: 30px;
+    width: 30px;
+}
+#container-2 {
+    display: flex;
+    min-height: 10vh;
+    justify-content: center;
+}
+#contact-button {
+    font-size: var(--nav-font-size);
+    transition: var(--smooth);
+}
+#just-text {
+    font-size: 50px;
+}
+#vscode-icon {
+    height: 30px;
+    width: 30px;
+}
+#discord-icon {
+    margin-top: 6px;
+    height: 26px;
+    width: 26px;
+}
+#buns {
+    display: flex;
+    flex-direction: row;
+    gap: 4px;
+}   
+#contact-button:hover{
+    transform: var(--scale);
+}
+#con3 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
