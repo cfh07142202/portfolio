@@ -129,3 +129,22 @@ body {
     justify-content: center;
     align-items: center;
 }
+#container2proj {
+    display: flex;
+    justify-content: center;
+    min-height: 6vh;
+}
+#container3 {
+    display: flex;
+    min-height: 92vh;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    gap: 25px;
+}
+.boxproj {
+    border-radius: 13px;
+    height: 160px;
+    width: 160px;
+    background-color: rgba(0, 0, 0, 0.607);
+}
