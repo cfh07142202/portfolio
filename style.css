@@ -15,7 +15,7 @@ body {
     min-height: 18vh;
     justify-content: center;
 }
-#dock {
+.dock {
     display: flex;
     justify-content: center;
     align-items: center;
@@ -51,7 +51,7 @@ body {
 }
 #programing-dock{
     display: flex;
-    width: 360px;
+    width: 437px;
     height: 70px;
     background-color: rgba(16, 16, 16, 0.209);
     flex-direction: row;
@@ -145,4 +145,16 @@ body {
     width: 160px;
     background-color: rgba(0, 0, 0, 0.607);
     backdrop-filter: blur(9px);
+}
+#box1proj {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#just-textproj {
+    color: white;
+}
+#git-icon {
+    width: 35px;
+    height: 35px;
 }
