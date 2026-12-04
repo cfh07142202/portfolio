@@ -9,5 +9,3 @@ This is a personal portfolio website I'm currently working on. Some pages and fe
 - An about me page
 - A projects page
 - A contact section
-
-I'm mainly using this project to improve my web development skills and experiment with different layouts.
