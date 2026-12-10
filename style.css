@@ -1,4 +1,3 @@
-/* after i am done with the website i will make it look good on phones and other devices :)*/
 :root {
     --smooth: transform 0.2s ease, background-color 0.2s ease; 
     --scale: scale(1.10);
@@ -130,32 +129,46 @@ body {
 #container2proj {
     display: flex;
     justify-content: center;
-    min-height: 6vh;
+    min-height: 30vh;
 }
 #container3 {
     display: flex;
-    min-height: 92vh;
+    min-height: 1vh;
     justify-content: center;
-    align-items: center;
     flex-direction: row;
     gap: 25px;
 }
 .boxproj {
+    text-align: center;
     border-radius: 13px;
-    height: 160px;
-    width: 160px;
-    background-color: rgba(0, 0, 0, 0.607);
+    height: 140px;
+    width: 380px;
+    background-color: rgba(44, 44, 44, 0.402);
     backdrop-filter: blur(9px);
-}
-#box1proj {
     display: flex;
     justify-content: center;
     align-items: center;
-}
-#just-textproj {
-    color: white;
+    flex-direction: column;
 }
 #git-icon {
     width: 35px;
     height: 35px;
+}
+/*i was not really sure what to put here to keep the same kinda feel and vibe of the page i just when to a darker colors*/
+@media (prefers-reduced-transparency: reduce) {
+    #programing-dock {
+        background-color: rgb(108, 108, 108);
+    }
+    .box {
+        background-color: rgb(71, 71, 71);
+    }
+    #aboutme-text {
+        background: rgb(72, 72, 72);
+    }
+    .dock {
+        background-color: rgb(182, 182, 182);
+    }
+    .boxproj {
+        background-color: rgb(94, 94, 94);
+    }
 }
