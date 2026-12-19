@@ -1,5 +1,5 @@
 
-# Portfolio Website
+# Portfolio site
 
 > **Work in progress – this project is NOT finished.**
 

@@ -1,7 +1,7 @@
 :root {
     --smooth: transform 0.2s ease, background-color 0.2s ease; 
     --scale: scale(1.10);
-    --nav-font-size: 30px;
+    --nav-font-size: 33px;
 }
 body {
     margin: 5px;
@@ -114,7 +114,7 @@ body {
     width: 30px;
 }
 #discord-icon {
-    margin-top: 6px;
+    margin-top: 6px; --nav-font-size: 30px;
     height: 26px;
     width: 26px;
 }
@@ -154,21 +154,186 @@ body {
     width: 35px;
     height: 35px;
 }
-/*i was not really sure what to put here to keep the same kinda feel and vibe of the page i just when to a darker colors*/
+#projects-button, #aboutme-button,#contact-button {
+    white-space: nowrap;
+}
 @media (prefers-reduced-transparency: reduce) {
     #programing-dock {
-        background-color: rgb(108, 108, 108);
+        background-color: rgb(190, 190, 190);
     }
     .box {
-        background-color: rgb(71, 71, 71);
+        background-color: rgb(154, 153, 153);
     }
     #aboutme-text {
-        background: rgb(72, 72, 72);
+        background: rgb(116, 116, 116);
     }
     .dock {
         background-color: rgb(182, 182, 182);
     }
     .boxproj {
+        background-color: rgb(141, 141, 141);
+    }
+}
+@media (prefers-reduced-motion: reduce) {
+    #projects-button {
+        transform: none;
+        transition: none;
+    }
+    #contact-button {
+        transition: none;
+    }
+    #contact-button:hover {
+        transform: none;
+    }
+    #projects-button:hover {
+        transform: none;
+    }
+    #aboutme-button {
+        transition: none;
+    }
+    #aboutme-button:hover {
+        transform: none;
+    }
+}
+@media (prefers-contrast: more) {
+        #programing-dock {
+        background-color: rgb(108, 108, 108);
+    }
+    .box {
+        background-color: rgb(71, 71, 71);
+        border-style: solid;
+    }
+    #aboutme-text {
+        background: rgb(72, 72, 72);
+    }
+    .dock {
+        background-color: rgb(1, 1, 1);
+    }
+    .boxproj {
         background-color: rgb(94, 94, 94);
+    }
+    #aboutme-button {
+        color: white;
+    }
+    #projects-button{ 
+        border-color: black;
+        color: white;
+        background-color: black;
+    }
+}
+@media (max-width: 500px) {
+    :root{
+         --nav-font-size: 25px;
+         --scale: scale(1.1);
+    }
+    #projects-button {
+        font-size: var(--nav-font-size);
+    }
+    .box {
+        height: 40px;
+        width: 40px;
+    }
+    #programing-dock {
+        width: 353px;
+        height: 50px
+    }
+}
+@media (max-width: 400px) {
+    :root{
+         --nav-font-size: 23px;
+         --scale: scale(1.1);
+    }
+    .dock {
+        height: 50px;
+        width: 530px;
+    }
+    #projects-button {
+        font-size: var(--nav-font-size);
+    }
+    .box {
+        height: 34px;
+        width: 34px;
+    }
+    #programing-dock {
+        width: 360px;
+        height: 50px;
+    }
+    #python-icon {
+        height: 25px;
+        width: 25px;
+    }
+    #html-icon {
+        width: 32px;
+        height: 32px;
+    }
+    #css-icon {
+        height: 26px;
+        width: 26px;
+    }
+    #git-icon {
+        height: 29px;
+        width: 29px;
+    }
+    #programing-dock {
+        width: 320px;
+        height: 48px;
+    }
+    #just-text {
+        font-size: 28px;
+    }
+    .dock {
+        height: 55px;
+        width: 350px;
+        gap: 20px;
+    }
+    #aboutme-text {
+        font-size: 10px;
+    }
+}
+@media (min-width: 2100px) {
+    :root {
+        --nav-font-size: 35px;
+    }
+    #aboutme-text {
+        font-size: 19px;
+    }
+    #projects-button {
+        font-size: var(--nav-font-size);
+    }
+    .box {
+        height: 56px;
+        width: 56px;
+    }
+    #programing-dock {
+        width: 480px;
+        height: 80px;
+    }
+    #python-icon {
+        height: 43px;
+        width: 43px;
+    }
+    #html-icon {
+        height: 55px;
+        width: 55px;
+    }
+    #css-icon {
+        height: 45px;
+        width: 45px;
+    }
+    #js-icon {
+        height: 55px;
+        width: 55px;
+    }
+    #linux-icon {
+        height: 45px;
+        width: 45px;
+    }
+    #vscode-icon {
+        height: 40px;
+        width: 40px;
+    }
+    #git-icon {
+        height: 45px;
+        width: 45px;
     }
 }
