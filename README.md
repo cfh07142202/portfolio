@@ -10,5 +10,5 @@ This is a personal portfolio website I'm currently working on. Some pages and fe
 - A projects page
 ## what i am planing & working on
 - a proper contact page
-- finish projects page
+- finish the projects page fully
 > " i am planing to use grid for the projects page"
